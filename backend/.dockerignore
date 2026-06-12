@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+.medusa
+apps/backend/.env
+apps/backend/.env.template
+.env
+.env.*
+.git
+.gitignore
+*.md
